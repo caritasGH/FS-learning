@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About myself</title>
+</head>
+<body>
+    <header>
+        <h1>Caritas</h1>
+        <nav>
+            <ul>
+                <li><a href = "#about">О себе</a></li>
+                <li><a href = "#stack">Стек</a></li>
+                <li><a href = "#contact">Связаться</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id = "about">
+            <h2>О себе</h2>
+            <img src = "kaneki.jpg" alt = "Мое лицо">
+            <p>Хочу научиться <strong>разрабатывать сайты</strong>, создавать что-то новое, приносить людям <span>пользу</span>.</p>
+        </section>
+        <section id = "stack">
+            <h2>Мой план изучения</h2>
+            <table border = "1">
+                <thead>
+                    <tr>
+                        <th>Технология</th>
+                        <th>Статус</th>
+                        <th>Срок изучения</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML5</td>
+                        <td>Изучено</td>
+                        <td>5 дней</td>
+                    </tr>
+                    <tr>
+                        <td>CSS3</td>
+                        <td>Не изучено</td>
+                        <td>1-2 недели</td>
+                    </tr>
+                </tbody>
+            </table>
+            <ol>
+                <li>Изучение HTML5</li>
+                <li>Далее изучение CSS3</li>
+                <li>Язык программирования JavaScript</li>
+                <li>Backend-разработка</li>
+            </ol>
+        </section>
+        <section id = "contact">
+            <h2>Связаться со мной</h2>
+            <form>
+                <div>
+                    <label for = "name">Ваше имя:</label>
+                    <input type = "text" id = "name" name = "username" required>
+                </div>
+
+                <div>
+                    <label for = "email">Ваша почта:</label>
+                    <input type = "email" id = "email" name = "pochta" placeholder = "Введите почту">
+                </div>
+                <div>
+                    <label for = "theme">Выберите тему для обращения:</label>
+                    <select id = "theme" name = "theme">
+                        <option value = "rezume">Предложение о работе</option>
+                        <option value = "project">Совместный проект</option>
+                        <option value = "Hello">Поздороваться</option>
+                    </select>
+                </div>
+                <div>
+                    <label for = "example">Текст сообщения:</label>
+                    <textarea id = "example" name = "example" rows = "4" cols = "30" placeholder = "Введите сообщение"></textarea>
+                </div>
+                <div>
+                    <input type = "checkbox" id = "agree" name = "is_agree" required>
+                    <label for = "agree">Согласен на обработку данных</label>
+                </div>
+                <button type = "submit">Отправить</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>2026 <a href = "https://github.com/caritasGH/FS-learning" target = "_blank">Ссылка на мой GitHub</a></p>
+    </footer>
+</body>
+</html>
