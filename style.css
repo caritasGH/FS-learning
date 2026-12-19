@@ -37,4 +37,77 @@ button {
     cursor: pointer;
     border: none;
     border-radius: 6px;
+    transition:0.3s;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+
+}
+
+.nav-ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-ul a {
+    text-decoration: none;
+}
+
+.nav-ul a:hover {
+    color:brown;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+
+button:hover {
+    color:darkorchid;
+    background-color: darksalmon;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+}
+
+input[type = "checkbox"],
+input[type = "checkbox"] + label {
+    display:inline-block;
+}
+
+input[type = "text"],
+input[type = "email"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 7px;
+    border: 2px solid #cccccc;
+    box-sizing: border-box;
+    font-family: inherit;
+    background-color:lightskyblue;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color:gold;
+    outline: none;
+}
+
+@media (max-width: 600px) {
+    .header,
+    .about {
+        flex-direction: column;
+    }
 }
