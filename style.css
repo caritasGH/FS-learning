@@ -1,0 +1,40 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    background-color:aquamarine;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+img {
+    width : 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+table {
+    width : 100%;
+    margin-bottom: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 8px;
+}
+
+button {
+    background-color:chartreuse;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+}
