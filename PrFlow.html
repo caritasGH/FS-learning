@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "Flow.css">
+    <title>ProjectFlow</title>
+</head>
+<body>
+    <header>
+        <h1>ProjectFlow</h1>
+        <div class = "head">
+            <a href = "#task" class = "btn-add">+ Новая задача</a>
+            <span class = "user-status">Разработчик (в сети)</span>
+       </div>
+    </header>
+    <main>
+        <form>
+        <section id = "task" class = "new-task">
+            <div>
+                <label for = "task-name">Название задачи</label>
+                <input type = "text" id = "task-name" name = "task-name">
+            </div>
+            <div>
+                <select id = "status" name = "status">
+                    <option value = "need do">Нужно сделать</option>
+                    <option value = "working">В работе</option>
+                    <option value = "done">Готово</option>
+                </select>
+            </div>
+            <div>
+                <select id = "priority" name = "priority">
+                    <option value = "low">Низкий</option>
+                    <option value = "mid">Средний</option>
+                    <option value = "high">Высокий</option>
+                </select>
+            </div>
+            <button type = "submit" class = "btn">Добавить</button>
+        </section>
+        </form>
+        <section>
+            <div class = "board">
+                <div class = "column">
+                <h2>Воскресенье</h2>
+                <article class = "task">
+                    <h3>Сегодня</h3>
+                    <p>Сходить в зал</p>
+                    <span class ="badge">Высокий</span>
+                </article>
+                <article class = "task">
+                    <p>Почитать книгу</p>
+                    <span class ="badge">Высокий</span>
+                </article>
+                
+                </div>
+                <div class = "column">
+                <h2>Понедельник</h2>
+                <article class = "task">
+                    <h3>Сделать завтра</h3>
+                    <p>Сходить на пару</p>
+                    <span class = "badge">Высокий</span>
+                </article>
+                <article class = "task">
+                    <p>Сдать курсач</p>
+                    <span class = "badge">Высокий</span>
+                </article>
+                
+                </div>
+                <div class = "column">
+                <h2>Сделать на каникулах</h2>
+                <article class = "task">
+                    <h3>Январь</h3>
+                    <p>Отдохнуть</p>
+                    <span class = "badge">Низкий</span>
+                </article>
+                <article class = "task">
+                    <p>Подготовиться к экзаменам</p>
+                    <span class = "badge">Низкий</span>
+                </article>
+                
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

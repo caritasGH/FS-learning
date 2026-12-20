@@ -1,0 +1,103 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: goldenrod;
+    max-width: 800px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-add {
+    padding: 0.6rem 1.2rem;
+    background-color:rgb(10, 195, 241);
+    text-decoration: none;
+    display: inline-block;
+    font-size:1rem;
+    border-radius:0.5rem;
+}
+
+.user-status {
+    padding: 0.8rem 1.4rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    color:blueviolet;
+}
+
+.btn {
+    background-color: aquamarine;
+    padding: 0.7rem 1.3rem;
+    border-radius: 0.5rem;
+    border:none;
+    transition: 0.5s;
+}
+.btn:hover {
+    color:rgb(43, 41, 163);
+}
+
+.head {
+    text-decoration: none;
+    padding: 20px;
+}
+
+.board {
+    display : grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:1.5rem;
+}
+
+.badge {
+    padding:0.7rem 1.5rem;
+    display: inline-block;
+    background-color: cyan;
+    border-radius: 0.3rem;
+    font-size:0.8rem;
+    border:1px solid#cbd5e1;
+    transition: 0.3s;
+}
+
+.badge:hover {
+    color:rgb(61, 255, 2);
+    border-color:black;
+    outline: none;
+}
+
+.new-task {
+    display: flex;
+    gap: 10px;
+    padding: 1.5rem;
+    align-items: center;
+}
+
+.column {
+    background-color: rgb(214, 45, 54);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.task {
+    background-color: white;
+    padding:1rem;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #cbd5e1;
+}
+.task:hover {
+    color:chocolate;
+    outline:none;
+    border-color: black;
+}
+
+@media (max-width: 768px) {
+    header,
+    .new-task {
+        flex-direction: column;
+    }
+    .board {
+        grid-template-columns: 1fr;
+    }
+}
