@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Пятерочка</h1>
+        <nav>
+            <ul class = "nav-ul">
+                <li><a href = "#catalog">Каталог</a></li>
+                <li><a href = "#compare">Сравнение</a></li>
+                <li><a href = "#order">Заказ</a></li>
+            </ul>
+        </nav>
+        <div>
+            <a href = "#order" class = "btn-add">Корзина(0)</a>
+        </div>
+    </header>
+    <main>
+        <section id = "catalog">
+            <div class = "products-grid">
+                <article class = "product-card">
+                    <h2>Молоко</h2>
+                    <img src = "moloko.jpg">
+                    <p>Пейте дети молоко, будете здоровы</p>
+                    <strong>89руб</strong>
+                    <button type = "button" class = "but">В корзину</button>
+                </article>
+                <article class = "product-card">
+                    <h2>Хлеб</h2>
+                    <img src= "bread.jpg">
+                    <p>Дает клетчатку</p>
+                    <strong>59руб</strong>
+                    <button type = "button" class = "but">В корзину</button>
+                </article>
+                <article class = "product-card">
+                    <h2>Чипсы</h2>
+                    <img src = "chips.jpg">
+                    <p>Вкусно и вредно</p>
+                    <strong>150руб</strong>
+                    <button type = "button" class = "but">В корзину</button>
+                </article>
+            </div>
+        </section>
+    <section id = "compare" class = "compare">
+        <h2 class = "name-table">Параметры</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Товар</th>
+                        <th>Производитель</th>
+                        <th>Гарантия</th>
+                        <th>Оценка</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    <tr>
+                        <td>Молоко</td>
+                        <td>Простоквашино</td>
+                        <td>2 недели</td>
+                        <td>4.9</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Хлеб</td>
+                        <td>Пекарня</td>
+                        <td>4 дня</td>
+                        <td>4.7</td>
+                    </tr>
+                    
+                    <tr>
+                        <td>Чипсы</td>
+                        <td>Lays</td>
+                        <td>1 год</td>
+                        <td>4.8</td>
+                    </tr>
+                </tbody>
+            </table>
+    </section>
+    <form>
+        <section id = "order" class = "help">
+            <h2>Форма обращения</h2>
+            <div>
+                <label for = "name">Ваше имя:</label>
+                <input type = "text" id = "name" name = "username" required>
+            </div>
+
+            <div>
+                <label for = "phone">Ваш номер телефона:</label>
+                <input type = "tel" id = "phone" name = "phone">
+            </div>
+            <h3>Выберите способ доставки:</h3>
+            <div>
+                <label for = "courier">Курьером</label>
+                <input type = "radio" id = "courier" name = "delivery" value = "courier" checked>
+            </div>
+            <div>
+                <label for = "pickup">Самовывоз</label>
+                <input type = "radio" id = "pickup" name = "delivery" value = "pickup">
+            </div>
+            <button type = "submit">Оформить заказ</button>
+        </section>
+    </form>
+    </main>
+</body>
+</html>
